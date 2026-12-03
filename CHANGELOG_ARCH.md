@@ -3,3 +3,4 @@
 - [3] sec: add rate-limiting middleware using token bucket
 - [4] test: expand pytest coverage across audio signal processing
 - [5] refactor: decouple audio preprocessing into async worker tasks
+- [6] docs: update API usage guides and Postman collection
