@@ -1,3 +1,4 @@
 - [1] perf: configure Uvicorn worker process concurrency tuning
 - [2] feat: implement robust Pydantic v2 validation models
 - [3] sec: add rate-limiting middleware using token bucket
+- [4] test: expand pytest coverage across audio signal processing
