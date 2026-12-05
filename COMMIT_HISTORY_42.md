@@ -1,3 +1,4 @@
 - feat(dsp): MFCC and chroma feature extraction
 - feat(nlp): transformer intent classification
 - feat(api): FastAPI async endpoints
+- test(pytest): async httpx tests
