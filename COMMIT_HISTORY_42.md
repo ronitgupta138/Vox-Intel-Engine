@@ -2,3 +2,4 @@
 - feat(nlp): transformer intent classification
 - feat(api): FastAPI async endpoints
 - test(pytest): async httpx tests
+- docker(compose): GPU inference service
